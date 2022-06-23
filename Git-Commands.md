@@ -1,4 +1,4 @@
-# Author: [Mateusz Ciapała](https://github.com/MateuszCiapala)
+### Author: [Mateusz Ciapała](https://github.com/MateuszCiapala)
 
 # Git Commands Guide
 
