@@ -1,6 +1,4 @@
-# Default informations
-
-## Project naming convetion
+# Project naming convetion
 #### Packages: Lowercase
 ###### Examples:
 - pl.simpleascoding.tutoringplatform
