@@ -17,7 +17,8 @@
 ### Third Step - Push & Pull Request
 ###### Once you're done with creating new feature for application follow these steps to share it with other contributors.
 
-1. Push your branch to remote server, first push require setting up upstream so follow with this command: `git push -u origin "your-branch-name"`1. After your first push, the upstream is set up, so you can make another push or multiple pushes with following command: `git push`
+1. Push your branch to remote server, first push require setting up upstream so follow with this command: `git push -u origin "your-branch-name"`
+1. After your first push, the upstream is set up, so you can make another push or multiple pushes with following command: `git push`
 1. Once you're done with all changes, you can make your first pull request. Follow to your github account & navigate to our organization > tutoring-platform repository.
 1. Click a green button called "Compare & pull request" located in line with your branch name.
 1. Fill topic with your functionality name, and add detailed description what it exactly does.
