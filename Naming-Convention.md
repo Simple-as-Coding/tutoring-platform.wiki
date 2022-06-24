@@ -30,12 +30,12 @@
 
 #### Commits: fix / feat tags with short note about feature/bug + description with dashes for every new line.
 ###### Example for feat tag ( adding new feature ):
-- feat
+- feat \
 git commit -m"feat: CryptoService implemented \
 -convert crypto feature added \
 -track crypto feature added \
 -crypto changes notification feature added"
-- fix 
+- fix \
 git commit -m"fix: bug:id \
 -fixed problems with register \
 -fixed problems with authenticate user"
