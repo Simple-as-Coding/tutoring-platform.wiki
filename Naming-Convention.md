@@ -25,8 +25,8 @@
 
 #### Branches: snake case
 ###### Examples:
-- my_branch
-- my_next_branch
+- my_new_feature
+- my_second_feature
 
 #### Commits: fix / feat tags with short note about feature/bug + description with dashes for every new line.
 ###### Example for feat tag ( adding new feature ):
