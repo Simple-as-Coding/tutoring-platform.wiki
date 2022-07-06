@@ -28,8 +28,19 @@
 - my_new_feature
 - my_second_feature
 
-#### Commits: fix / feat tags with short note about feature/bug + description with dashes for every new line.
-###### Example for feat tag ( adding new feature ):
+#### Commits: tags with short note about commit + description with dashes for every new line.
+###### Available tags:
+
+- build: Changes that affect the build system or external dependencies.
+- ci: Changes to our CI configuration files and scripts.
+- docs: Documentation only changes.
+- feat: A new feature.
+- fix: A bug fix.
+- perf: A code change that improves performance.
+- refactor: A code change that neither fixes a bug nor adds a feature.
+- style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc).
+- test: Adding missing tests or correcting existing tests.
+###### Example for feat & fix tag:
 - feat \
 git commit -m"feat: CryptoService implemented \
 -convert crypto feature added \
