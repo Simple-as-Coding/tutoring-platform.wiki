@@ -43,20 +43,20 @@
 ###### Example for feat & fix tag:
 * For feat
 ```
-git commit -m"feat: CryptoService implemented \
--convert crypto feature added \
--track crypto feature added \
+git commit -m"feat: CryptoService implemented
+-convert crypto feature added
+-track crypto feature added
 -crypto changes notification feature added"
 ```
 * For #1 fix
 ```
-git commit -m"fix: bug:id \
--fixed problems with register \
+git commit -m"fix: bug:id
+-fixed problems with register
 -fixed problems with authenticate user"
 ```
 * For #2 fix
 ```
-git commit -m"fix: Missing methods in UserService \
--added method to retrieve user age \
+git commit -m"fix: Missing methods in UserService
+-added method to retrieve user age
 -fixed method that returns userName"
 ```
