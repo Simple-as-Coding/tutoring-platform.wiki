@@ -65,8 +65,8 @@ git commit -m"fix: Missing methods in UserService
 -fixed method that returns userName"
 ```
 * For documentation
-        ```
-        git commit -m"docs: Addes documentation for docker
-        -added docker launching, stopping scripts
-        -added docker installation procedure
-        ```
+```
+ commit -m"docs: Addes documentation for docker
+ docker launching, stopping scripts
+ docker installation procedure
+```
