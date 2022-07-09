@@ -45,20 +45,23 @@
 - style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc).
 - test: Adding missing tests or correcting existing tests.
 ##### Example for feat & fix tag:
-* For feat
+
+For feat
 ```
 git commit -m"feat: CryptoService implemented
 -convert crypto feature added
 -track crypto feature added
 -crypto changes notification feature added"
 ```
-* For #1 fix
+
+For #1 fix
 ```
 git commit -m"fix: bug:id
 -fixed problems with register
 -fixed problems with authenticate user"
 ```
-* For #2 fix
+
+For #2 fix
 ```
 git commit -m"fix: Missing methods in UserService
 -added method to retrieve user age
