@@ -1,6 +1,7 @@
-## Project naming convetion
+## Project naming convention
 
 ### Packages: lowercase
+
 <p>
 #### Examples:
 - ```pl.simpleascoding.tutoringplatform```
