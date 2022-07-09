@@ -18,8 +18,8 @@
 
 #### Constants: Uppercase
 ###### Examples:
-- ```static final TEN_MINUTES_IN_MILIS;
-- ```static final ONE_HOUR;
+- ```static final TEN_MINUTES_IN_MILIS;```
+- ```static final ONE_HOUR;```
 
 # Git & Github naming convention
 
