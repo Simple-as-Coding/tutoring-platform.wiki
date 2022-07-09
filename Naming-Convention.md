@@ -1,25 +1,25 @@
 # Project naming convetion
 #### Packages: lowercase
 ###### Examples:
-- ```java pl.simpleascoding.tutoringplatform```
-- ```java tutoringplatform.api```
+- ```pl.simpleascoding.tutoringplatform```
+- ```tutoringplatform.api```
 
 #### Classes, Interfaces, Enums, Records: camel case ( UpperCamelCase )
 ###### Examples:
-- ```java public interface UserService{}```
-- ```java public class UserServiceImpl{}```
+- ```public interface UserService{}```
+- ```public class UserServiceImpl{}```
 
 #### Methods & variables: mixed case ( lowerCamelCase )
 ###### Examples:
-- ```javap rivate void setName(){};```
-- ```java public String getName(){};```
-- ```java int exampleNumber;```
-- ```java String myName;```
+- ```private void setName(){};```
+- ```public String getName(){};```
+- ```int exampleNumber;```
+- ```String myName;```
 
 #### Constants: Uppercase
 ###### Examples:
-- ```java static final TEN_MINUTES_IN_MILIS;
-- ```java static final ONE_HOUR;
+- ```static final TEN_MINUTES_IN_MILIS;
+- ```static final ONE_HOUR;
 
 # Git & Github naming convention
 
