@@ -2,11 +2,10 @@
 
 ### Packages: lowercase
 
-<p>
 #### Examples:
 - ```pl.simpleascoding.tutoringplatform```
 - ```tutoringplatform.api```
-</p>
+
 
 #### Classes, Interfaces, Enums, Records: camel case ( UpperCamelCase )
 
