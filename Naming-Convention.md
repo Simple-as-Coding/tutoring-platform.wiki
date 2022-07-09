@@ -1,12 +1,12 @@
 ## Project naming convetion
 
 ### Packages: lowercase
-
+<p>
 #### Examples:
 - ```pl.simpleascoding.tutoringplatform```
 - ```tutoringplatform.api```
+</p>
 
-<p>
 #### Classes, Interfaces, Enums, Records: camel case ( UpperCamelCase )
 
 ##### Examples:
