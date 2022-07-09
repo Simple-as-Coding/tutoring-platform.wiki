@@ -6,22 +6,22 @@
 
 #### Classes, Interfaces, Enums, Records: camel case ( UpperCamelCase )
 ###### Examples:
-- public interface UserService{}
-- public class UserServiceImpl{}
+- ```javapublic interface UserService{}```
+- ```javapublic class UserServiceImpl{}```
 
 #### Methods & variables: mixed case ( lowerCamelCase )
 ###### Examples:
-- private void setName(){};
-- public String getName(){};
-- int exampleNumber;
-- String myName;
+- ```javaprivate void setName(){};```
+- ```javapublic String getName(){};```
+- ```javaint exampleNumber;```
+- ```javaString myName;```
 
 #### Constants: Uppercase
 ###### Examples:
-- static final TEN_MINUTES_IN_MILIS;
-- static final ONE_HOUR;
+- ```javastatic final TEN_MINUTES_IN_MILIS;
+- ```javastatic final ONE_HOUR;
 
-# Git & Github naming convetion
+# Git & Github naming convention
 
 #### Branches: snake case
 ###### Examples:
