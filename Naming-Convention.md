@@ -42,15 +42,15 @@
 - test: Adding missing tests or correcting existing tests.
 ###### Example for feat & fix tag:
 - feat \
-git commit -m"feat: CryptoService implemented \
+`git commit -m"feat: CryptoService implemented \
 -convert crypto feature added \
 -track crypto feature added \
--crypto changes notification feature added"
+-crypto changes notification feature added"`
 - fix \
-git commit -m"fix: bug:id \
+`git commit -m"fix: bug:id \
 -fixed problems with register \
--fixed problems with authenticate user"
+-fixed problems with authenticate user"`
 - fix \
-git commit -m"fix: Missing methods in UserService \
+`git commit -m"fix: Missing methods in UserService \
 -added method to retrieve user age \
--fixed method that returns userName"
+-fixed method that returns userName"`
