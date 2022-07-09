@@ -60,3 +60,11 @@ git commit -m"fix: Missing methods in UserService
 -added method to retrieve user age
 -fixed method that returns userName"
 ```
+* For documentation
+```
+git commit -m"docs: Addes documentation for docker
+-added docker launching, stopping scripts
+-added docker installation procedure
+```
+
+
