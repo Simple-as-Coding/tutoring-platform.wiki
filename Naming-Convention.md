@@ -51,6 +51,6 @@
 -fixed problems with register \
 -fixed problems with authenticate user"```
 - fix example:
-```git commit -m"fix: Missing methods in UserService  
--added method to retrieve user age  
--fixed method that returns userName"```
+`git commit -m"fix: Missing methods in UserService`
+`-added method to retrieve user age`
+`-fixed method that returns userName"`
