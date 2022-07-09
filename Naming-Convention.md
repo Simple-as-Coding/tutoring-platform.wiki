@@ -66,7 +66,7 @@ git commit -m"fix: Missing methods in UserService
 ```
 * For documentation
 ```
- commit -m"docs: Addes documentation for docker
- docker launching, stopping scripts
- docker installation procedure
+commit -m"docs: Addes documentation for docker
+-docker launching, stopping scripts
+-docker installation procedure
 ```
