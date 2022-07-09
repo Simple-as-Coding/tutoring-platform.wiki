@@ -6,7 +6,7 @@
 - ```pl.simpleascoding.tutoringplatform```
 - ```tutoringplatform.api```
 
-<br /><br /><br /><br /><br />
+<p>
 #### Classes, Interfaces, Enums, Records: camel case ( UpperCamelCase )
 
 ##### Examples:
