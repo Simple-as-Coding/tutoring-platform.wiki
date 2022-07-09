@@ -1,8 +1,8 @@
 # Project naming convetion
 #### Packages: lowercase
 ###### Examples:
-```java- pl.simpleascoding.tutoringplatform
-- tutoringplatform.api```
+- ```javapl.simpleascoding.tutoringplatform```
+- ```javatutoringplatform.api```
 
 #### Classes, Interfaces, Enums, Records: camel case ( UpperCamelCase )
 ###### Examples:
