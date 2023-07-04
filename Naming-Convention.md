@@ -35,15 +35,14 @@
 #### Commits: tags with short note about commit + description with dashes for every new line.
 ##### Available tags:
 
-- build: Changes that affect the build system or external dependencies.
+- alm: Changes that affect the build system or external dependencies.
 - ci: Changes to our CI configuration files and scripts.
-- docs: Documentation only changes.
+- doc: Documentation only changes.
 - feat: A new feature.
 - fix: A bug fix.
-- perf: A code change that improves performance.
-- refactor: A code change that neither fixes a bug nor adds a feature.
-- style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc).
-- test: Adding missing tests or correcting existing tests.
+- ref: A code change that neither fixes a bug nor adds a feature.
+- sty: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc).
+- test: Any changes to tests - new/refactor/delete.
 ##### Example for feat & fix tag:
 
 For feat
@@ -70,7 +69,7 @@ git commit -m"fix: Missing methods in UserService
 
 For documentation
 ```
-commit -m"docs: Addes documentation for docker
+commit -m"doc: Addes documentation for docker
 -docker launching, stopping scripts
 -docker installation procedure
 ```
